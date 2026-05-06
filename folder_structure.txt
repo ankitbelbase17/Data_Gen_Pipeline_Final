@@ -1,0 +1,95 @@
+dataset_v3/
+│
+├── humans/
+│   ├── male/
+│   │   ├── mh_000001.png
+│   │   ├── mh_000002.png
+│   │   └── mh_000003.png
+│   │
+│   └── female/
+│       ├── fh_000004.png
+│       ├── fh_000005.png
+│       └── fh_000006.png
+│
+├── edited/
+│   ├── easy/
+│   │   ├── male/
+│   │   │   ├── mh_000001_e01.png
+│   │   │   └── mh_000002_e01.png
+│   │   │
+│   │   └── female/
+│   │       └── fh_000004_e01.png
+│   │
+│   ├── medium/
+│   │   ├── male/
+│   │   │   └── mh_000001_e02.png
+│   │   │
+│   │   └── female/
+│   │       └── fh_000005_e01.png
+│   │
+│   └── hard/
+│       ├── male/
+│       │   └── mh_000003_e01.png
+│       │
+│       └── female/
+│           └── fh_000006_e02.png
+│
+├── clothes/
+│   ├── male/
+│   │   ├── mc_000101.png
+│   │   └── mc_000102.png
+│   │
+│   └── female/
+│       ├── fc_000201.png
+│       └── fc_000202.png
+│
+├── dataset_ultimate/
+	├── human.jsonl (combined from female.jsonl and male.jsonl)
+	├── easy/
+	│   ├── male/
+	│   │   ├── initial_person_image/
+	│   │   │   ├── mh_000001_e01.png
+	│   │   │   └── mh_000002_e01.png
+	│   │   ├── cloth_image/
+	│   │   │   ├── mh_000001_e01_mc00101_upper.png
+	│   │   │   └── mh_000002_e01_mc00102_lower.png
+	│   │   └── tryon_image/
+	│   │       ├── mh_000001_e01_mc00101.png
+	│   │       └── mh_000002_e01_mc00102.png
+	│   └── female/
+	│       ├── initial_person_image/
+	│       │   └── fh_000004_e01.png
+	│       ├── cloth_image/
+	│       │   └── fh_000004_e01_fc00201_upper.png
+	│       └── tryon_image/
+	│           └── fh_000004_e01_fc00201.png
+	├── medium/
+	│   ├── male/
+	│   │   ├── initial_person_image/
+	│   │   │   └── mh_000001_e02.png
+	│   │   ├── cloth_image/
+	│   │   │   └── mh_000001_e02_mc00102_lower.png
+	│   │   └── tryon_image/
+	│   │       └── mh_000001_e02_mc00102.png
+	│   └── female/
+	│       ├── initial_person_image/
+	│       │   └── fh_000005_e01.png
+	│       ├── cloth_image/
+	│       │   └── fh_000005_e01_fc00202_dress.png
+	│       └── tryon_image/
+	│           └── fh_000005_e01_fc00202.png
+	└── hard/
+	    ├── male/
+	    │   ├── initial_person_image/
+	    │   │   └── mh_000003_e01.png
+	    │   ├── cloth_image/
+	    │   │   └── mh_000003_e01_mc00101_upper.png
+	    │   └── tryon_image/
+	    │       └── mh_000003_e01_mc00101.png
+	    └── female/
+	        ├── initial_person_image/
+	        │   └── fh_000006_e02.png
+	        ├── cloth_image/
+	        │   └── fh_000006_e02_fc00202_dress.png
+	        └── tryon_image/
+	            └── fh_000006_e02_fc00202.png
